@@ -32,7 +32,6 @@ Publisher → MQTT Broker → Subscriber Web Dashboard
 - publisher_battery.py
 - subscriber1.py
 - subscriber2.py
-- README.md
 - requirements.txt
 
 ---
