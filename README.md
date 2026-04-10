@@ -42,7 +42,6 @@ Publisher → MQTT Broker → Subscriber Web Dashboard
 - Flask
 - MQTT (paho-mqtt)
 - HiveMQ Cloud
-- HTML, CSS, JavaScript
 
 ---
 ## 🔥 Pengembangan Selanjutnya
