@@ -1,0 +1,5 @@
+paho-mqtt
+psutil
+nvidia-ml-py3
+flask
+gputil
