@@ -27,13 +27,13 @@ Publisher → MQTT Broker → Subscriber Web Dashboard
 ---
 
 ## 📂 Struktur Proyek
--publisher_cpu.py
--publisher_memory.py
--publisher_battery.py
--subscriber1.py
--subscriber2.py
--README.md
--requirements.txt
+- publisher_cpu.py
+- publisher_memory.py
+- publisher_battery.py
+- subscriber1.py
+- subscriber2.py
+- README.md
+- requirements.txt
 
 ---
 
